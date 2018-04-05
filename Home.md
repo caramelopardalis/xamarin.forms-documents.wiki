@@ -548,6 +548,20 @@ Fast renderers は、ネイティブビューの階層を平坦化すること�
 
 * [Layout Compression - Xamarin](https://developer.xamarin.com/guides/xamarin-forms/user-interface/layouts/layout-compression/)
 
+### Linker
+
+### レイアウト
+
+Xamarin.Forms ではネイティブのレイアウトエンジンとは別に Xamarin.Forms のレイアウトエンジンが挟まるため、重くなりやすいレイアウトの指定を避けておいたほうが得策です。幸いなことに先人たちが陥ったハマりポイントに関する知見がいくつかあるので事前に頭に入れておいたほうが良いと思います。その場では問題が起きていなくても、後から入ったデザインの変更や画面回転の対応など、思いもしないところで問題が発生する場合があります。
+
+#### AbsoluteLayout と Grid の AutoSize
+
+やむを得ない限り AutoSize を指定するのはやめたほうが良いです。
+
+レイアウトが少し複雑になっただけでも描画がちらついたりする場合があり、もしそうなってしまった場合、自力でサイズ計算をして絶対値指定するように修正する羽目になります (私の場合、問題にならないだろうと甘く見ていたおかげで、後々この修正作業をしなければならない状況を体験することが出来ました👼)。そうなる前に、あらかじめ AutoSize を指定しなくて済むデザインを考えたほうが労力は少なく済みます。
+
+#### StackLayout の VerticalOptions と HorizontalOptions
+
 ## コミュニティ
 
 ## 書籍
