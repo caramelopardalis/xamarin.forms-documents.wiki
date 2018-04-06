@@ -91,6 +91,31 @@ XAML (ザムル) は Xamarin.Forms アプリケーションのユーザーイン
 
 XAML には GUI デザイナーがまだ存在しないので手書きする必要があります。ただし、Visual Studio による補間機能などの支援があるので単純なエディターでプレーンテキストを編集するより少しは楽です。
 
+#### StringFormat
+
+XAML 上で System.String.Format メソッドを使った文字列処理を書くための構文が用意されています (内部的にはマークアップ拡張 (Markup extension) という機能を利用しています)。
+
+次のようにバインディング時に `StringFormat` 属性を記述するだけです。
+
+```xml
+<Slider x:Name="slider" />
+<Label Text="{Binding Source={x:Reference slider},
+                      Path=Value,
+                      StringFormat='The slider value is {0:F2}'}" />
+```
+
+**参考**
+
+* [String Formatting - Xamarin | Microsoft Docs](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/app-fundamentals/data-binding/string-formatting)
+
+#### ValueConverter
+
+ValueConverter とは、View と ViewModel 間のデータバインディングで値が送られる際に呼ばれる処理です。これを実装してバインディング時に宣言することで、表示のための適切な値に変換したり型を変換したりします。
+
+**参考**
+
+* [Binding Value Converters - Xamarin | Microsoft Docs](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/app-fundamentals/data-binding/converters)
+
 ### レイアウト
 
 #### サイズ
