@@ -618,3 +618,7 @@ XAML のコンパイルがうまくいってないようです。PCL プロジ�
 #### The "User7ZipPath" parameter is not supported by the "XamarinDownloadArchives" task. Verify the parameter exists on the task, and it is a settable public instance property.
 
 ビルドタスクのバージョンが古いと色々問題があるらしいです。NuGet でソリューションにインストールされた Xamarin.Build.Download をアップデートし、Visual Studio を再起動すると直ります。
+
+#### Value cannot be null. Parameter name: clrNamespace
+
+XAML の記述に誤りがあると、このメッセージが出る場合があります。使用している名前空間をちゃんとインポート出来ているか (XAML ファイル内の最初に定義する `xmlns:～` ってやつ) を確認してみてください。
