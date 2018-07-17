@@ -91,6 +91,10 @@ XAML (ザムル) は Xamarin.Forms アプリケーションのユーザーイン
 
 XAML には GUI デザイナーがまだ存在しないので手書きする必要があります。ただし、Visual Studio による補間機能などの支援があるので単純なエディターでプレーンテキストを編集するより少しは楽です。
 
+#### ボックスモデル
+
+CSS でいうところの content-box と同じです。WidthRequest と HeightRequest の値に Padding の値は含まれません (つまり、実際に表示される領域は WidthRequest/HeightRequest + Padding になります)。
+
 #### StringFormat
 
 XAML 上で System.String.Format メソッドを使った文字列処理を書くための構文が用意されています (内部的にはマークアップ拡張 (Markup extension) という機能を利用しています)。
