@@ -537,6 +537,8 @@ Xamarin.Forms が提供している Gesture Recognizer はイベントのバブ�
 
 これらの対策方法はパフォーマンスの向上に役立ちますが、もしあなたのプロジェクトで発生している問題が別の要因にある場合、大した改善は得られません。
 
+また、[Jason Smith's Xamarin Forms Performance Tips · Kent Boogaart](https://kent-boogaart.com/blog/jason-smith%27s-xamarin-forms-performance-tips) の内容も非常に役に立つと思います。
+
 ### Layout Compression
 
 #### 概要
@@ -593,10 +595,10 @@ Xamarin.Forms ではネイティブのレイアウトエンジンとは別に Xa
 
 #### StackLayout の VerticalOptions と HorizontalOptions
 
-#### AbsoluteLayout の再レイアウト
+#### AbsoluteLayout/RelativeLayout の再レイアウト
 
-画面回転に対応する場合、AbsoluteLayout はうまく再レイアウトしてくれない場合があることに注意してください。おそらく複雑なレイアウトになるほど発生しやすい現象です。
-この問題を回避するためには、AbsoluteLayout が表示された (IsVisible が false から true になった)、および画面が回転した (ビューの OnSizeChanged もしくは ContentPage の OnSizeAllocated が呼ばれた) タイミングで、その AbsoluteLayout の ForceLayout() メソッドを呼び出してください。多分回避できると思います。
+画面回転に対応する場合、AbsoluteLayout/RelativeLayout はうまく再レイアウトしてくれない場合があることに注意してください。おそらく複雑なレイアウトになるほど発生しやすい現象です。
+この問題を回避するためには、AbsoluteLayout/RelativeLayout が表示された (IsVisible が false から true になった)、および画面が回転した (ビューの OnSizeChanged もしくは ContentPage の OnSizeAllocated が呼ばれた) タイミングで、その AbsoluteLayout/RelativeLayout の ForceLayout() メソッドを呼び出してください。多分回避できると思います。
 
 ## コミュニティ
 
