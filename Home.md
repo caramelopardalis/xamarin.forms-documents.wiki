@@ -593,6 +593,11 @@ Xamarin.Forms ではネイティブのレイアウトエンジンとは別に Xa
 
 #### StackLayout の VerticalOptions と HorizontalOptions
 
+#### AbsoluteLayout の再レイアウト
+
+画面回転に対応する場合、AbsoluteLayout はうまく再レイアウトしてくれない場合があることに注意してください。おそらく複雑なレイアウトになるほど発生しやすい現象です。
+この問題を回避するためには、AbsoluteLayout が表示された (IsVisible が false から true になった)、および画面が回転した (ビューの OnSizeChanged もしくは ContentPage の OnSizeAllocated が呼ばれた) タイミングで、その AbsoluteLayout の ForceLayout() メソッドを呼び出してください。多分回避できると思います。
+
 ## コミュニティ
 
 ## 書籍
