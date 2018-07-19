@@ -18,6 +18,17 @@
 
 ### SDK
 
+### デバッグ
+
+アプリがクラッシュしても Logcat に有用な情報が出力されない場合、adb で下記コマンドを入力することにより原因解析ができます。
+
+```
+pull /data/anr/traces.txt.bugreport C:\Users\xxx\Desktop
+pull /data/anr/traces.txt C:\Users\xxx\Desktop
+```
+
+ANR (Application Not Responding) が発生すると上記ファイルに随時書き込まれていくので手がかりになります。
+
 ## iOS
 
 ### ガイドライン
