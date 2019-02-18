@@ -74,6 +74,10 @@ MSIL から iOS バイナリーへの AOT コンパイル、バンドルへの�
 
 ファイル保存時の自動フォーマットや、プロジェクトごとにエディターのタブの色を変えるなど、細かなツールの集合体です。
 
+#### Local History for Visual Studio
+
+#### VS Live Share
+
 #### 
 
 ## Android エミュレーター
